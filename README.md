@@ -24,6 +24,7 @@ I'm **Osman Deniz Savaş**, a passionate developer who started with **Android De
 
 ## 📌 Featured Projects
 - GROZZ
+- KRYPTON
 
 ### 🔹 Android Development:
 - Will Be Updated
