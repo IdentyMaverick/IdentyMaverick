@@ -26,9 +26,6 @@ I'm **Osman Deniz Savaş**, a passionate developer who started with **Android De
 - GROZZ
 - KRYPTON
 
-### 🔹 Android Development:
-- Will Be Updated
-
 ## 📫 Connect with Me
 - 🌐 Website: [osmandenizsavas.com](https://osmandenizsavas.com)
 - 💼 LinkedIn: [Osman Deniz Savaş](https://tr.linkedin.com/in/osmandenizsavas)
