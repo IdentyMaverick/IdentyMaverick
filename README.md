@@ -4,13 +4,13 @@
 
 I'm **Osman Deniz Savaş**, a passionate developer who started with **Android Development**. I love exploring new technologies.
 
-- 💻 **Multiplatform Full Stack Mobile Developer**: Android, IOS
+- 💻 **Multiplatform Mobile Developer**: Android, IOS
 
 ## 🔧 Technologies & Tools
 - Jetpack Compose
 
 ### 💾 Programming Languages:
-- Kotlin | Java
+- Kotlin
 
 🛠 **Tech Stack & Tools**
 
