@@ -4,7 +4,9 @@
 
 I'm **Osman Deniz Savaş**, a passionate developer who started with **Android Development**. I love exploring new technologies.
 
-- 💻 **Multiplatform Mobile Developer**: Android, IOS
+- 💻 **Multiplatform Mobile Developer & Learner**: Android, IOS
+- Network & Network Security Learner
+- Cyber Security Learner
 
 ## 🔧 Technologies & Tools
 - Jetpack Compose
